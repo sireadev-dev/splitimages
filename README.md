@@ -1,0 +1,2 @@
+# splitimages
+splittheme
